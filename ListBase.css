@@ -1,0 +1,39 @@
+a{
+    text-decoration: none;
+    color: #333333;
+}
+h1{
+    font-size: 70px;
+    color: #333333;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+    border-bottom:5px solid black;
+    padding-bottom: 30px ;
+    margin-bottom: 0px;
+}
+ol{
+    font-size: 50px;
+    margin: 50px;
+    border-right:5px solid black;
+    margin-top: 0px ;
+    padding:0;;
+    display:inline;
+    margin-left:100px;
+}
+#grid #main{
+    padding-left:30px;
+    padding-right:100px;
+}
+p{
+    font-size:30px;
+}
+#lst{
+    margin-top:30px;
+}
+h2{
+    font-size:50px;
+}
+body {
+    min-width: 2000px; /* 페이지 최소 가로폭 */
+}
